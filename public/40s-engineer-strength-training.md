@@ -5,8 +5,8 @@ tags:
   - エンジニア
   - 筋トレ
 private: false
-updated_at: ""
-id: null
+updated_at: '2026-12-04T08:45:21+09:00'
+id: c06d8dd8b30fa6731f7c
 organization_url_name: kddiagile
 slide: false
 ignorePublish: false
