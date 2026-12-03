@@ -16,7 +16,7 @@ agreed_posting_campaign_term: false
 
 :::note info
 この記事は人が書きました。
-100%人力校正です。
+図以外は100%人力校正です。
 :::
 
 みなさま、Happy Holidays!!
